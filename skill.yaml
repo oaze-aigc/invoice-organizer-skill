@@ -1,0 +1,8 @@
+name: invoice_organizer
+version: 0.1.0
+description: 把一堆发票信息整理成报销/记账台账：分类汇总、查重、核对抬头税号、按公司报销规则标出不合格票据。只整理真实票据，绝不造假。
+trigger: 帮我整理发票
+author: oaze-aigc
+license: MIT
+language: zh-CN
+category: office-automation
